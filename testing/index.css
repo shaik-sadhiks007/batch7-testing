@@ -1,0 +1,30 @@
+ /* 1. tag selector ---- it will apply the styles to the that related tags */
+
+
+ body {
+     background-color: rgb(181, 204, 32)
+ }
+
+ h1 {
+     color: red;
+     background-color: black;
+ }
+
+ /* 2. class selector ----- it will apply the styles to the class only */
+
+ .ssc {
+
+     color: rgb(0, 255, 4);
+     background-color: black;
+
+ }
+
+ .sixth {
+     color: blue;
+     background-color: black;
+ }
+
+ #firstnumber {
+     color: brown;
+     background-color: blueviolet;
+ }
